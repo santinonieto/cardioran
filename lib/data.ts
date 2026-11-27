@@ -84,8 +84,8 @@ export const clinica = {
  * `hasta` en formato ISO con zona horaria de Argentina (-03:00).
  */
 export const aviso = {
-  texto: "Este sábado 21 de noviembre atendemos de 10 a 14 hs.",
-  hasta: "2026-11-21T23:59:59-03:00",
+  texto: "Este sábado 28 de noviembre atendemos de 12 a 16 hs.",
+  hasta: "2026-11-28T16:00:00-03:00",
 };
 
 /**
