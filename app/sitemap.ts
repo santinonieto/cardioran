@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paginas = [
     { ruta: "", prioridad: 1 },
     { ruta: "/servicios", prioridad: 0.9 },
+    { ruta: "/ergometria", prioridad: 0.8 },
     { ruta: "/nosotros", prioridad: 0.7 },
     { ruta: "/contacto", prioridad: 0.8 },
   ];

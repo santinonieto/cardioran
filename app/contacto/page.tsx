@@ -4,6 +4,7 @@ import { clinica, fotos } from "@/lib/data";
 import { WhatsAppIcon } from "../components/WhatsAppButton";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contacto" },
   title: "Contacto",
   description:
     "Contactate con CARDIORAN por WhatsApp. Shipton 1045, Concepción, Tucumán.",

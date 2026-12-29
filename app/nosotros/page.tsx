@@ -4,6 +4,7 @@ import Reveal from "../components/Reveal";
 import Galeria from "../components/Galeria";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/nosotros" },
   title: "El profesional",
   description: `Conocé al ${doctor.nombre}, médico cardiólogo en Concepción, Tucumán.`,
 };

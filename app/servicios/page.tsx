@@ -11,6 +11,7 @@ import {
 import Reveal from "../components/Reveal";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/servicios" },
   title: "Servicios",
   description: "Consultas y estudios cardiológicos disponibles en el consultorio.",
 };
@@ -44,6 +45,14 @@ export default function ServiciosPage() {
               <span className="font-medium text-brand-700">Para qué sirve: </span>
               {s.paraQue}
             </p>
+            {s.pagina && (
+              <Link
+                href={s.pagina}
+                className="mt-5 text-sm font-semibold text-ink-900 underline underline-offset-4 hover:text-brand-700"
+              >
+                Cómo es y cómo prepararte
+              </Link>
+            )}
             <a
               href={whatsappTurno(s)}
               target="_blank"

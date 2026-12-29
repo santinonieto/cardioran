@@ -18,6 +18,8 @@ export type Servicio = {
   icono: string;
   /** Cómo se nombra en el mensaje de WhatsApp: "quisiera un turno para ___". */
   turno: string;
+  /** Página propia del estudio, si tiene. */
+  pagina?: string;
 };
 
 export type Horario = {
@@ -238,6 +240,7 @@ export const servicios: Servicio[] = [
   },
   {
     slug: "ergometria",
+    pagina: "/ergometria",
     nombre: "Ergometría",
     turno: "una ergometría",
     descripcion:
@@ -247,6 +250,58 @@ export const servicios: Servicio[] = [
     icono: "🏃",
   },
 ];
+
+/**
+ * Página /ergometria. Datos del Dr. Nieto (29/12/2026): 30 minutos con preparación,
+ * una hora y media desde la última comida, informe en el momento, con orden médica.
+ */
+export const ergometria = {
+  bajada:
+    "Una prueba de esfuerzo en cinta que muestra cómo responde tu corazón al ejercicio. Dura unos 30 minutos y te llevás el informe en el momento.",
+  queEs:
+    "La ergometría, o prueba de esfuerzo, registra la actividad eléctrica del corazón y la presión mientras caminás en una cinta. Algunas alteraciones no aparecen en reposo y sí cuando el corazón trabaja más.",
+  cuando: [
+    "Dolor o molestias en el pecho al hacer esfuerzo",
+    "Apto físico deportivo",
+    "Control, cuando tu médico lo considera necesario",
+  ],
+  pasos: [
+    { titulo: "Preparación", texto: "Completamos tu historia clínica y te conectamos al equipo." },
+    { titulo: "La prueba", texto: "Caminás en la cinta y el esfuerzo aumenta de a poco, con control del corazón y la presión." },
+    { titulo: "El informe", texto: "Te lo entregamos en el momento." },
+  ],
+  preparacion: [
+    { titulo: "Comida", texto: "Dejá pasar una hora y media desde la última comida." },
+    { titulo: "Ropa", texto: "Vení con ropa y calzado cómodos." },
+    { titulo: "Medicación", texto: "Traé las cajas o una lista de lo que tomás. No suspendas ningún remedio por tu cuenta." },
+    { titulo: "Orden médica", texto: "Traé el pedido de tu médico." },
+  ],
+  preguntas: [
+    {
+      pregunta: "¿Necesito orden médica?",
+      respuesta:
+        "Sí. La solicita tu médico de cabecera o tu cardiólogo, después de una consulta y con el electrocardiograma hecho.",
+    },
+    {
+      pregunta: "¿Y si no tengo la orden?",
+      respuesta:
+        "Podés empezar por una consulta con el Dr. Nieto, que evalúa si necesitás el estudio.",
+    },
+    {
+      pregunta: "¿Cuánto dura?",
+      respuesta: "Unos 30 minutos en total, con la preparación incluida.",
+    },
+    {
+      pregunta: "¿Los chicos pueden hacerla?",
+      respuesta: "Sí, si la solicita su pediatra o su cardiólogo infantil.",
+    },
+    {
+      pregunta: "¿Atienden obras sociales?",
+      respuesta:
+        "Atendemos distintas obras sociales y prepagas. Escribinos para confirmar la tuya.",
+    },
+  ] as Pregunta[],
+};
 
 /**
  * Preguntas frecuentes.
